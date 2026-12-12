@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AeroTruck liveries for MSFS 2024</title>
+<meta name="description" content="Free aircraft liveries for Microsoft Flight Simulator 2024 by RosKud: the AeroTruck Logistics fleet and a few guests.">
+<meta property="og:title" content="AeroTruck liveries for MSFS 2024">
+<meta property="og:description" content="12 free liveries by RosKud. Turn every aircraft around before you download it.">
+<meta property="og:image" content="https://rostykk.github.io/liveries/img/og.jpg">
+<meta property="og:url" content="https://rostykk.github.io/liveries/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<script>try{var l=localStorage.getItem("lang")}catch(e){}document.documentElement.lang=l||(/^uk/i.test(navigator.language)?"uk":"en")</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,900&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+:root{--blue:#0046F3;--navy:#002E57;--yellow:#FBD50D;--ground:#E8ECF1;--soft:#48627d;--disp:"Exo 2","Arial Narrow",sans-serif;--gap:clamp(20px,3vw,44px);color-scheme:light}
+*{box-sizing:border-box}
+html[lang=en] [lang=uk],html[lang=uk] [lang=en]:not(html){display:none}
+body{margin:0;background:var(--ground);color:var(--navy);font:400 1rem/1.55 "IBM Plex Sans",system-ui,sans-serif}
+.wrap{max-width:1440px;margin:0 auto;padding-inline:clamp(16px,4vw,56px)}
+h1,h2,h3{font-family:var(--disp);font-weight:900;font-style:italic;margin:0;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.hero{position:relative;background:#141a2c;color:#fff;overflow:hidden}
+.hero>img{display:block;width:100%;height:min(92vh,56vw);min-height:520px;object-fit:cover;object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0e1424cc 0,#0e142400 32%),linear-gradient(0deg,#0e1424e6 0,#0e142400 46%)}
+.hero .wrap{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:space-between;padding-block:clamp(16px,2.4vw,32px) clamp(24px,4vw,56px)}
+.bar{display:flex;justify-content:space-between;align-items:flex-start}
+.bar img{width:clamp(76px,8vw,118px);height:auto}
+h1{font-size:clamp(2.3rem,6.6vw,5.6rem);line-height:.98;letter-spacing:-.015em}
+.hero p{margin-top:12px;font-size:clamp(1rem,1.5vw,1.2rem);max-width:46ch;color:#dbe4ef}
+main{padding-top:var(--gap)}
+.langs{display:flex}
+.langs button{min-height:44px;min-width:44px;border:0;background:none;font:600 .95rem "IBM Plex Sans",sans-serif;color:#cfd9e6;cursor:pointer;border-bottom:3px solid transparent}
+.langs button[aria-pressed=true]{color:#fff;border-color:var(--yellow)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(var(--gap)*1.5) var(--gap)}
+.wide{grid-column:1/-1}
+section>h2{font-size:clamp(1.5rem,3vw,2.3rem);margin:clamp(56px,8vw,104px) 0 var(--gap)}
+.stage{container-type:inline-size;position:relative;background:var(--stage);aspect-ratio:16/9;overflow:hidden;touch-action:pan-y;user-select:none}
+.stage.on{cursor:grab}.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.stage.on .photo{visibility:hidden}
+.stage.on:active{cursor:grabbing}
+.wide .stage{aspect-ratio:2/1}
+.strip{display:flex;gap:6px;margin-top:6px}
+.strip button{flex:0 1 108px;min-width:0;min-height:44px;padding:0;border:0;background:var(--navy);cursor:pointer;position:relative}
+.strip img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.strip button[aria-pressed=true]{outline:3px solid var(--blue);outline-offset:-3px}
+.strip button[aria-pressed=true] img{outline:3px solid var(--blue);outline-offset:-3px}
+.strip .spin{background:none;box-shadow:inset 0 0 0 1.5px #a9b7c6;color:var(--navy);font:400 .8rem/1.2 "IBM Plex Sans",sans-serif;padding:4px 4px;flex:0 0 auto!important;min-width:68px!important}
+.strip .spin b{display:block;font:italic 900 1.05rem/1.1 var(--disp);color:var(--blue)}
+.reg{position:absolute;inset:0;display:grid;place-items:center;font:italic 900 calc(136cqw/var(--n))/1 var(--disp);color:color-mix(in oklab,var(--stage),#fff 24%);white-space:nowrap;letter-spacing:-.03em;pointer-events:none}
+#e170 .reg{color:#EDF1F6}
+.plane{position:absolute;inset:6% 4%;width:92%;height:88%;object-fit:contain;pointer-events:none}
+.turn[hidden]{display:none}
+.turn{display:flex;align-items:center;gap:0 14px;flex-wrap:wrap;min-height:48px;margin-top:6px;font-size:.95rem}
+.turn label{display:flex;align-items:center;gap:12px;flex:1 1 170px;color:var(--soft)}
+.turn input{flex:1;min-width:90px;height:44px;margin:0;accent-color:var(--blue);cursor:pointer}
+.turn button{min-height:44px;padding:0 2px;border:0;background:none;font:inherit;color:var(--blue);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.turn button[aria-pressed=true]{color:var(--navy);text-decoration-thickness:3px}
+.info{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:start;margin-top:8px}
+h3{font-size:clamp(1.3rem,2.1vw,1.75rem);line-height:1.12}
+h3 em{color:var(--blue);display:block}
+.txt p{margin-top:8px;max-width:58ch}
+.needs,.note{font-size:.925rem;color:var(--soft)}
+.needs b{font-weight:600;color:var(--navy)}
+.dl{display:grid;justify-items:end;gap:6px}
+.dl small{font-size:.875rem;color:var(--soft);font-variant-numeric:tabular-nums}
+.get{display:grid;place-items:center;min-height:48px;padding:8px 22px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none;text-align:center}
+a.get:hover{background:var(--navy)}
+.soon{background:none;color:var(--soft);box-shadow:inset 0 0 0 1.5px #a9b7c6;font-weight:400}
+.how{background:var(--navy);color:#fff;margin-top:clamp(64px,9vw,120px);padding-block:clamp(40px,6vw,76px)}
+.how h2{font-size:clamp(1.5rem,3vw,2.3rem);color:var(--yellow)}
+.how ol{margin:20px 0 0;padding-left:1.3em;max-width:62ch;display:grid;gap:10px}
+.how ol::marker,.how li::marker{color:var(--yellow);font-weight:600}
+.how p{margin-top:24px;max-width:66ch;color:#c3d2e2;font-size:.925rem}
+.how code{font:inherit;font-weight:600}
+@media(min-width:861px) and (max-width:1120px){.liv:not(.wide) .info{grid-template-columns:minmax(0,1fr)}.liv:not(.wide) .dl{justify-items:start}}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.wide .stage{aspect-ratio:16/9}}
+@media(max-width:560px){.hero>img{height:auto;aspect-ratio:3/4;object-position:57% 50%}.info{grid-template-columns:minmax(0,1fr)}.dl{justify-items:stretch}.dl small{text-align:center}}
+</style>
+</head>
+<body>
+<header class="hero"><img src="img/hero.webp" srcset="img/hero-s.webp 1280w, img/hero.webp 2560w" sizes="100vw" width="2560" height="1423" fetchpriority="high" alt="AeroTruck A320 with a beaver's face painted on the nose, on a wet apron at dusk">
+<div class="wrap"><div class="bar"><img src="img/logo.webp" width="320" height="308" alt="AeroTruck"><div class="langs" role="group" aria-label="Language / Мова"><button type="button" data-lang="en">EN</button><button type="button" data-lang="uk">УКР</button></div></div>
+<div><h1><span lang="en">Liveries for MSFS 2024</span><span lang="uk">Лівреї для MSFS 2024</span></h1>
+<p><span lang="en">The AeroTruck Logistics fleet and a few guests. 12 free downloads by RosKud.</span><span lang="uk">Флот AeroTruck Logistics і кілька гостей. 12 безкоштовних ліврей від RosKud.</span></p></div></div></header>
+<div class="wrap">
+<main>
+<div class="grid">
+<article class="liv wide" id="taylorcraft" style="--stage:#F2E6C9">
+<div class="stage" data-id="taylorcraft"><span class="reg" aria-hidden="true" style="--n:6">UR-DAM</span>
+<img class="plane" width="1600" height="520" alt="Taylorcraft BC-12D, AeroTruck Jet Age" draggable="false"><img class="photo" src="img/taylorcraft/p0.webp" width="2000" height="1000" alt="Taylorcraft BC-12D, AeroTruck Jet Age, in the simulator" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Taylorcraft BC-12D, AeroTruck Jet Age: 1"><img src="img/taylorcraft/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Taylorcraft BC-12D, AeroTruck Jet Age: 2"><img src="img/taylorcraft/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="2" aria-pressed="false" aria-label="Taylorcraft BC-12D, AeroTruck Jet Age: 3"><img src="img/taylorcraft/t2.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="3" aria-pressed="false" aria-label="Taylorcraft BC-12D, AeroTruck Jet Age: 4"><img src="img/taylorcraft/t3.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="4" aria-pressed="false" aria-label="Taylorcraft BC-12D, AeroTruck Jet Age: 5"><img src="img/taylorcraft/t4.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Taylorcraft BC-12D, AeroTruck Jet Age: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Taylorcraft BC-12D <em><span lang="en">AeroTruck Jet Age</span><span lang="uk">AeroTruck Jet Age</span></em></h3><p><span lang="en">The bush branch: “No runway? No problem. No promises.” The cabin is full of stickers, notes and jokes. Fits all five versions, floats and skis included.</span><span lang="uk">Наша буш-філія: «No runway? No problem. No promises». У салоні повно наліпок, записок і жартів. Є для всіх п’яти версій, з поплавками й лижами теж.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">Got Friends Taylorcraft BC-12D</span><span lang="uk">Got Friends Taylorcraft BC-12D</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 377 MB</span><span lang="uk">7z, 377 МБ</span></small></div></div></article>
+<article class="liv" id="e170" style="--stage:#FFFFFF">
+<div class="stage" data-id="e170"><span class="reg" aria-hidden="true" style="--n:6">UR-KRB</span>
+<img class="plane" width="1200" height="524" alt="Embraer E170, AeroTruck Logistics" draggable="false"><img class="photo" src="img/e170/p0.webp" width="1400" height="788" alt="Embraer E170, AeroTruck Logistics, in the simulator" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Embraer E170, AeroTruck Logistics: 1"><img src="img/e170/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Embraer E170, AeroTruck Logistics: 2"><img src="img/e170/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="2" aria-pressed="false" aria-label="Embraer E170, AeroTruck Logistics: 3"><img src="img/e170/t2.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Embraer E170, AeroTruck Logistics: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Embraer E170 <em><span lang="en">AeroTruck Logistics</span><span lang="uk">AeroTruck Logistics</span></em></h3><p><span lang="en">The house colours on a regional jet.</span><span lang="uk">Кольори компанії на регіональному джеті.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">FlightSim Studio E170 (E-Jets)</span><span lang="uk">FlightSim Studio E170 (E-Jets)</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 3.3 MB</span><span lang="uk">7z, 3,3 МБ</span></small></div></div></article>
+<article class="liv" id="ch47-jetage" style="--stage:#F6A93B">
+<div class="stage" data-id="ch47-jetage"><span class="reg" aria-hidden="true" style="--n:6">UR-VLT</span>
+<img class="plane" width="1200" height="528" alt="Boeing CH-47D Chinook, AeroTruck Jet Age" draggable="false"><img class="photo" src="img/ch47-jetage/p0.webp" width="1400" height="788" alt="Boeing CH-47D Chinook, AeroTruck Jet Age, in the simulator" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Boeing CH-47D Chinook, AeroTruck Jet Age: 1"><img src="img/ch47-jetage/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Boeing CH-47D Chinook, AeroTruck Jet Age: 2"><img src="img/ch47-jetage/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="2" aria-pressed="false" aria-label="Boeing CH-47D Chinook, AeroTruck Jet Age: 3"><img src="img/ch47-jetage/t2.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Boeing CH-47D Chinook, AeroTruck Jet Age: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Boeing CH-47D Chinook <em><span lang="en">AeroTruck Jet Age</span><span lang="uk">AeroTruck Jet Age</span></em></h3><p><span lang="en">A two-tone scheme from the 1950s that never were. Motto: “If we can’t lift it, you didn’t need it.”</span><span lang="uk">Двоколірна схема з п’ятдесятих, яких не було. Девіз: «If we can’t lift it, you didn’t need it».</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">Miltech Simulations CH-47D Chinook</span><span lang="uk">Miltech Simulations CH-47D Chinook</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 58 MB</span><span lang="uk">7z, 58 МБ</span></small></div></div></article>
+<article class="liv" id="757" style="--stage:#FBD50D">
+<div class="stage" data-id="757"><span class="reg" aria-hidden="true" style="--n:6">N409AM</span>
+<img class="plane" width="1200" height="401" alt="Boeing 757-200, AeroTruck Logistics" draggable="false"><img class="photo" src="img/757/p0.webp" width="1400" height="788" alt="Boeing 757-200, AeroTruck Logistics, in the simulator" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Boeing 757-200, AeroTruck Logistics: 1"><img src="img/757/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Boeing 757-200, AeroTruck Logistics: 2"><img src="img/757/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Boeing 757-200, AeroTruck Logistics: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Boeing 757-200 <em><span lang="en">AeroTruck Logistics</span><span lang="uk">AeroTruck Logistics</span></em></h3><p><span lang="en">The flagship freighter in the house colours: blue over white, yellow engines, the beaver on the fin.</span><span lang="uk">Флагман вантажного флоту в кольорах компанії: синій верх, білий низ, жовті двигуни, на кілі бобер.</span></p><p class="note"><span lang="en">The public version has no ClearCoat layer, so it is a little less glossy than in the pictures.</span><span lang="uk">У публічній версії немає шару ClearCoat, тому вона блищить трохи менше, ніж на знімках.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">BlueBird Simulations 757-200, Rolls-Royce engines, scimitar winglets</span><span lang="uk">BlueBird Simulations 757-200, двигуни Rolls-Royce, вінглети scimitar</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 163 MB</span><span lang="uk">7z, 163 МБ</span></small></div></div></article>
+<article class="liv" id="a320" style="--stage:#FF9A5A">
+<div class="stage" data-id="a320"><span class="reg" aria-hidden="true" style="--n:7">RO-SKUD</span>
+<img class="plane" width="1200" height="505" alt="Airbus A320, AeroTruck 2025" draggable="false"><img class="photo" src="img/a320/p0.webp" width="1400" height="788" alt="Airbus A320, AeroTruck 2025, in the simulator" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Airbus A320, AeroTruck 2025: 1"><img src="img/a320/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Airbus A320, AeroTruck 2025: 2"><img src="img/a320/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Airbus A320, AeroTruck 2025: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Airbus A320 <em><span lang="en">AeroTruck 2025</span><span lang="uk">AeroTruck 2025</span></em></h3><p><span lang="en">The 2025 scheme, with a beaver’s face on the nose and a yellow tail.</span><span lang="uk">Схема 2025 року: на носі боброва мордочка, хвіст жовтий.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">Fenix A320, IAE engines, wingtip fences</span><span lang="uk">Fenix A320, двигуни IAE, малі закінцівки крила</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 128 MB</span><span lang="uk">7z, 128 МБ</span></small></div></div></article>
+<article class="liv wide" id="global" style="--stage:#D9B36A">
+<div class="stage" data-id="global"><span class="reg" aria-hidden="true" style="--n:6">UR-GLD</span>
+<img class="plane" width="1600" height="539" alt="Bombardier Global 6000, AeroTruck VIP" draggable="false"><img class="photo" src="img/global/p0.webp" width="2000" height="1000" alt="Bombardier Global 6000, AeroTruck VIP, in the simulator" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Bombardier Global 6000, AeroTruck VIP: 1"><img src="img/global/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Bombardier Global 6000, AeroTruck VIP: 2"><img src="img/global/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="2" aria-pressed="false" aria-label="Bombardier Global 6000, AeroTruck VIP: 3"><img src="img/global/t2.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Bombardier Global 6000, AeroTruck VIP: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Bombardier Global 6000 <em><span lang="en">AeroTruck VIP</span><span lang="uk">AeroTruck VIP</span></em></h3><p><span lang="en">The boardroom on wings: metallic blue over near-black navy, a gold pinstripe, and a map of Ukraine in contour lines on the tail.</span><span lang="uk">Літак для керівництва: синій металік, майже чорний низ, золота лінія, а на хвості карта України з горизонталей.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">iniBuilds Global 6000</span><span lang="uk">iniBuilds Global 6000</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 74 MB</span><span lang="uk">7z, 74 МБ</span></small></div></div></article>
+<article class="liv" id="hawker-aerotruck" style="--stage:#FBD50D">
+<div class="stage" data-id="hawker-aerotruck"><span class="reg" aria-hidden="true" style="--n:6">UR-BBR</span>
+<img class="plane" width="1200" height="434" alt="Hawker 800XP, AeroTruck Logistics" draggable="false"><img class="photo" src="img/hawker-aerotruck/p0.webp" width="1400" height="788" alt="Hawker 800XP, AeroTruck Logistics, in the simulator" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Hawker 800XP, AeroTruck Logistics: 1"><img src="img/hawker-aerotruck/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Hawker 800XP, AeroTruck Logistics: 2"><img src="img/hawker-aerotruck/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Hawker 800XP, AeroTruck Logistics: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Hawker 800XP <em><span lang="en">AeroTruck Logistics</span><span lang="uk">AeroTruck Logistics</span></em></h3><p><span lang="en">The company runabout, with the registration on the nacelles.</span><span lang="uk">Службовий бізнес-джет, реєстрація на гондолах двигунів.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">FlightFX Hawker 800XP</span><span lang="uk">FlightFX Hawker 800XP</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 33 MB</span><span lang="uk">7z, 33 МБ</span></small></div></div></article>
+<article class="liv" id="ch47-vault" style="--stage:#FBD50D">
+<div class="stage" data-id="ch47-vault"><span class="reg" aria-hidden="true" style="--n:6">UR-VLT</span>
+<img class="plane" width="1200" height="528" alt="Boeing CH-47D Chinook, AeroTruck Vault Blue" draggable="false"><img class="photo" src="img/ch47-vault/p0.webp" width="1400" height="788" alt="Boeing CH-47D Chinook, AeroTruck Vault Blue" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Boeing CH-47D Chinook, AeroTruck Vault Blue: 1"><img src="img/ch47-vault/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Boeing CH-47D Chinook, AeroTruck Vault Blue: 2"><img src="img/ch47-vault/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Boeing CH-47D Chinook, AeroTruck Vault Blue: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Boeing CH-47D Chinook <em><span lang="en">AeroTruck Vault Blue</span><span lang="uk">AeroTruck Vault Blue</span></em></h3><p><span lang="en">The same Chinook, blue from nose to ramp with yellow lettering. A wink at a certain vault company.</span><span lang="uk">Той самий Чінук, синій від носа до рампи, з жовтими написами. Привіт одній компанії, що будує сховища.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">Miltech Simulations CH-47D Chinook</span><span lang="uk">Miltech Simulations CH-47D Chinook</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 54 MB</span><span lang="uk">7z, 54 МБ</span></small></div></div></article>
+</div>
+<section><h2><span lang="en">Also in the hangar</span><span lang="uk">Ще в ангарі</span></h2>
+<div class="grid">
+<article class="liv" id="dhc2" style="--stage:#FFCC00">
+<div class="stage" data-id="dhc2"><span class="reg" aria-hidden="true" style="--n:6">UR-BVR</span>
+<img class="plane" width="1200" height="392" alt="DHC-2 Beaver, Ukrposhta" draggable="false"><img class="photo" src="img/dhc2/p0.webp" width="1400" height="788" alt="DHC-2 Beaver, Ukrposhta, in the simulator" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="DHC-2 Beaver, Ukrposhta: 1"><img src="img/dhc2/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="DHC-2 Beaver, Ukrposhta: 2"><img src="img/dhc2/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="2" aria-pressed="false" aria-label="DHC-2 Beaver, Ukrposhta: 3"><img src="img/dhc2/t2.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="DHC-2 Beaver, Ukrposhta: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>DHC-2 Beaver <em><span lang="en">Ukrposhta</span><span lang="uk">Укрпошта</span></em></h3><p><span lang="en">The Ukrainian post, delivered by Beaver. Wheels and floats.</span><span lang="uk">Укрпошта, яку возить «Бобер». На колесах і на поплавках.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">DHC-2 Beaver (Blackbird Simulations, MSFS 2024), wheels or floats</span><span lang="uk">DHC-2 Beaver (Blackbird Simulations, MSFS 2024), колеса або поплавки</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 100 MB</span><span lang="uk">7z, 100 МБ</span></small></div></div></article>
+<article class="liv" id="an28" style="--stage:#8FB4D9">
+<div class="stage" data-id="an28"><span class="reg" aria-hidden="true" style="--n:3">ЗСУ</span>
+<img class="plane" width="1200" height="408" alt="Antonov An-28, Ukrainian Air Force, drone hunter" draggable="false"><img class="photo" src="img/an28/p0.webp" width="1400" height="788" alt="Antonov An-28, Ukrainian Air Force, drone hunter, in the simulator" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Antonov An-28, Ukrainian Air Force, drone hunter: 1"><img src="img/an28/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Antonov An-28, Ukrainian Air Force, drone hunter: 2"><img src="img/an28/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="2" aria-pressed="false" aria-label="Antonov An-28, Ukrainian Air Force, drone hunter: 3"><img src="img/an28/t2.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Antonov An-28, Ukrainian Air Force, drone hunter: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Antonov An-28 <em><span lang="en">Ukrainian Air Force, drone hunter</span><span lang="uk">ПС ЗСУ, мисливець на дрони</span></em></h3><p><span lang="en">A grey An-28 with Ukrainian markings and tally marks under the cockpit.</span><span lang="uk">Сірий Ан-28 з українськими знаками й рядами позначок під кабіною.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">Antonov An-28 (Microsoft, MSFS 2024), wheeled version</span><span lang="uk">Antonov An-28 (Microsoft, MSFS 2024), колісна версія</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 90 MB</span><span lang="uk">7z, 90 МБ</span></small></div></div></article>
+<article class="liv" id="hawker-windrose" style="--stage:#B9475A">
+<div class="stage" data-id="hawker-windrose"><span class="reg" aria-hidden="true" style="--n:6">UR-WRS</span>
+<img class="plane" width="1200" height="434" alt="Hawker 800XP, Windrose" draggable="false"><img class="photo" src="img/hawker-windrose/p0.webp" width="1400" height="788" alt="Hawker 800XP, Windrose, in the simulator" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Hawker 800XP, Windrose: 1"><img src="img/hawker-windrose/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Hawker 800XP, Windrose: 2"><img src="img/hawker-windrose/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="2" aria-pressed="false" aria-label="Hawker 800XP, Windrose: 3"><img src="img/hawker-windrose/t2.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Hawker 800XP, Windrose: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Hawker 800XP <em><span lang="en">Windrose</span><span lang="uk">Windrose</span></em></h3><p><span lang="en">A recreation of the real Windrose aircraft, drawn from photographs.</span><span lang="uk">Відтворення справжнього борту Windrose за фотографіями.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">FlightFX Hawker 800XP</span><span lang="uk">FlightFX Hawker 800XP</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 34 MB</span><span lang="uk">7z, 34 МБ</span></small></div></div></article>
+<article class="liv" id="p180" style="--stage:#7FD6C8">
+<div class="stage" data-id="p180"><span class="reg" aria-hidden="true" style="--n:7">CATFISH</span>
+<img class="plane" width="1200" height="372" alt="Piaggio P.180 Avanti II, Catfish Voyager" draggable="false"><img class="photo" src="img/p180/p0.webp" width="1400" height="788" alt="Piaggio P.180 Avanti II, Catfish Voyager" loading="lazy" draggable="false"></div>
+<div class="strip"><button type="button" data-photo="0" aria-pressed="true" aria-label="Piaggio P.180 Avanti II, Catfish Voyager: 1"><img src="img/p180/t0.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" data-photo="1" aria-pressed="false" aria-label="Piaggio P.180 Avanti II, Catfish Voyager: 2"><img src="img/p180/t1.webp" width="240" height="135" alt="" loading="lazy"></button><button type="button" class="spin" aria-pressed="false"><b>360°</b><span lang="en">Walk around</span><span lang="uk">Навколо</span></button></div>
+<div class="turn" hidden><label><span lang="en">Turn</span><span lang="uk">Повернути</span><input type="range" min="0" max="7" step="1" value="1" aria-label="Piaggio P.180 Avanti II, Catfish Voyager: turn / повернути"></label>
+<button type="button" data-view="top"><span lang="en">Top</span><span lang="uk">Згори</span></button><button type="button" data-view="below"><span lang="en">Belly</span><span lang="uk">Знизу</span></button></div>
+<div class="info"><div class="txt"><h3>Piaggio P.180 Avanti II <em><span lang="en">Catfish Voyager</span><span lang="uk">Catfish Voyager</span></em></h3><p><span lang="en">A catfish. The whiskers were already there.</span><span lang="uk">Сом. Вуса в нього були ще з заводу.</span></p>
+<p class="needs"><b><span lang="en">Aircraft</span><span lang="uk">Літак</span></b> <span lang="en">FlightFX Piaggio P.180 Avanti II</span><span lang="uk">FlightFX Piaggio P.180 Avanti II</span></p></div><div class="dl"><span class="get soon"><span lang="en">Link coming soon</span><span lang="uk">Посилання скоро буде</span></span><small><span lang="en">7z, 7.0 MB</span><span lang="uk">7z, 7,0 МБ</span></small></div></div></article>
+</div></section>
+</main>
+</div>
+<footer class="how"><div class="wrap">
+<h2><span lang="en">How to install</span><span lang="uk">Як установити</span></h2>
+<ol lang="en"><li>Close the simulator.</li><li>Open the archive with 7-Zip, WinRAR or Windows 11 and unpack the livery folder into your MSFS 2024 <code>Community</code> folder.</li><li>Start the simulator, choose the aircraft, and pick the livery in its list.</li></ol>
+<ol lang="uk"><li>Закрий симулятор.</li><li>Відкрий архів у 7-Zip, WinRAR або Windows 11 і розпакуй теку лівреї в <code>Community</code> від MSFS 2024.</li><li>Запусти симулятор, вибери літак і знайди ліврею в його списку.</li></ol>
+<p lang="en">You need the aircraft itself: the archives hold only the livery. Google Drive may warn that it cannot scan a large file for viruses; that is normal for archives of this size.</p>
+<p lang="uk">Потрібен сам літак: в архівах лише ліврея. Google Drive може попередити, що не зміг перевірити великий файл на віруси. Для архівів такого розміру це звичайна річ.</p>
+<p lang="en">Freeware fan work for flight simulation. AeroTruck Logistics is a fictional airline. Not affiliated with the aircraft developers or the companies shown.</p>
+<p lang="uk">Безкоштовна фанатська робота для авіасимулятора. AeroTruck Logistics вигадана авіакомпанія. Не пов’язано з розробниками літаків і компаніями, чиї кольори тут показані.</p>
+</div></footer>
+<script>
+const RING=["left_side","front_left","front","front_right","right_side","back_right","back","back_left"],root=document.documentElement;
+function lang(l){root.lang=l;try{localStorage.setItem("lang",l)}catch(e){}document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l))}
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>lang(b.dataset.lang));lang(root.lang==="uk"?"uk":"en");
+document.querySelectorAll(".liv").forEach(a=>{
+ const q=s=>a.querySelector(s),st=q(".stage"),img=q(".plane"),ph=q(".photo"),r=q("input"),turn=q(".turn"),spin=q(".spin"),ps=a.querySelectorAll("[data-photo]"),bs=a.querySelectorAll("[data-view]"),id=st.dataset.id,keep=[];
+ const show=v=>{img.src=`img/${id}/${v}.webp`;bs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===v))};
+ const ring=i=>{r.value=i=(i%8+8)%8;show(RING[i])};
+ const mode=on=>{st.classList.toggle("on",on);turn.hidden=!on;spin.setAttribute("aria-pressed",on);
+  if(on){ps.forEach(b=>b.setAttribute("aria-pressed","false"));if(!keep.length)[...RING,"top","below"].forEach(v=>{const p=new Image;p.src=`img/${id}/${v}.webp`;keep.push(p)});ring(+r.value)}};
+ ps.forEach(b=>b.onclick=()=>{mode(false);ph.src=`img/${id}/p${b.dataset.photo}.webp`;ps.forEach(x=>x.setAttribute("aria-pressed",x===b))});
+ spin.onclick=()=>mode(true);r.oninput=()=>ring(+r.value);
+ bs.forEach(b=>b.onclick=()=>b.getAttribute("aria-pressed")==="true"?ring(+r.value):show(b.dataset.view));
+ let x0=null,i0=0;
+ st.onpointerdown=e=>{if(e.button||!st.classList.contains("on"))return;x0=e.clientX;i0=+r.value;st.setPointerCapture(e.pointerId)};
+ st.onpointermove=e=>{if(x0===null)return;const n=((i0+Math.round((e.clientX-x0)/(st.clientWidth/9)))%8+8)%8;if(n!==+r.value)ring(n)};
+ st.onpointerup=st.onpointercancel=()=>{x0=null};
+});
+</script>
+</body>
+</html>
